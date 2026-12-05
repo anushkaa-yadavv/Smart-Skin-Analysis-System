@@ -1,0 +1,21 @@
+@import "tailwindcss";
+body {
+  font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+}
+
+h1, h2 {
+  font-family: "Fraunces", Georgia, serif;
+  letter-spacing: -0.01em;
+}
+
+
+body {
+  background-color: #F3ECE2;
+  color: #2D2A26;
+}
+
+/* Layout ka grey background warm tone mein */
+.bg-gray-50 {
+  background-color: #F3ECE2 !important;
+}
+
