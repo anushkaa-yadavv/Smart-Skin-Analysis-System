@@ -1,0 +1,16 @@
+# Environment
+.env
+**/.env
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# React
+node_modules/
+dist/
+
+# User uploads
+Backend/uploads/
