@@ -14,3 +14,22 @@ dist/
 
 # User uploads
 Backend/uploads/
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Python cache and test files
+*.py[cod]
+.pytest_cache/
+
+# Temporary project backups
+*.pre_ai_backup
+Backend/backups/
+
+# User-uploaded images and files
+Backend/uploads/
+
+# Local model experiments and duplicate exports
+Skin_Analysis_Results/
+Skin_Model_Export/
+Smart_Skin_Analysis_Backend/

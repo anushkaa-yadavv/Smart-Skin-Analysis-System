@@ -1,0 +1,22 @@
+{
+    "architecture": "EfficientNet-B0",
+    "num_classes": 3,
+    "classes": [
+        "dry",
+        "normal",
+        "oily"
+    ],
+    "input_size": 224,
+    "mean": [
+        0.485,
+        0.456,
+        0.406
+    ],
+    "std": [
+        0.229,
+        0.224,
+        0.225
+    ],
+    "test_accuracy": 0.5075,
+    "test_macro_f1": 0.4916
+}
